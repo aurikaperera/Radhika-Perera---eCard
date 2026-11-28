@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>R P – Business Card & Portfolio</title>
+<style>
+:root{--bg:#f3f5f8;--surface:#fff;--text:#14212e;--muted:#5b6b7b;--accent:#0f6b7a;--line:#dde3ea;--hero:#0f2a43;--herotext:#fff;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d141b;--surface:#16212b;--text:#e8eef4;--muted:#93a4b5;--accent:#4cc3d4;--line:#26343f;--hero:#0a1a2a;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0d141b;--surface:#16212b;--text:#e8eef4;--muted:#93a4b5;--accent:#4cc3d4;--line:#26343f;--hero:#0a1a2a;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.55 "Segoe UI",system-ui,-apple-system,Helvetica,Arial,sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding:20px 16px 48px}
+nav{display:flex;gap:8px;margin-bottom:16px}
+nav a{flex:1;text-align:center;padding:10px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--text);text-decoration:none;font-weight:600;font-size:14px}
+nav a.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+.hero{background:var(--hero);color:var(--herotext);border-radius:20px;padding:28px 24px}
+.hero h1{margin:0;font-size:34px;letter-spacing:.5px}
+.hero p{margin:4px 0 0;opacity:.85}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px;margin-top:14px}
+.btns{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.btn{display:block;text-align:center;padding:12px;border-radius:12px;background:var(--accent);color:#fff;text-decoration:none;font-weight:600}
+.btn.alt{background:transparent;color:var(--accent);border:1px solid var(--accent)}
+.row{margin:8px 0}.row b{display:inline-block;min-width:78px;color:var(--muted);font-weight:600}
+.row a{color:var(--accent)}
+.qrs{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.qr{text-align:center}
+.qr .box{background:#fff;padding:10px;border-radius:12px;display:inline-block;border:1px solid var(--line)}
+.qr .box img,.qr .box canvas{display:block;max-width:100%;height:auto}
+.qr small{display:block;margin-top:8px;color:var(--muted)}
+h2{font-size:13px;letter-spacing:1.5px;text-transform:uppercase;color:var(--accent);margin:0 0 10px}
+.job{padding:12px 0;border-top:1px solid var(--line)}.job:first-of-type{border-top:0}
+.job h3{margin:0;font-size:16px}.job .m{color:var(--muted);font-size:13px}
+.job ul{margin:6px 0 0;padding-left:18px}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags span{background:var(--bg);border:1px solid var(--line);padding:4px 10px;border-radius:999px;font-size:13px}
+details{margin-top:14px}summary{cursor:pointer;color:var(--muted);font-size:14px}
+input{width:100%;padding:10px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--text);margin:8px 0}
+button{padding:10px 14px;border-radius:8px;border:0;background:var(--accent);color:#fff;font-weight:600;cursor:pointer}
+.view{display:none}.view.on{display:block}
+.av{width:84px;height:84px;border-radius:50%;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;font-size:30px;font-weight:700;margin-bottom:12px;overflow:hidden}.av img{width:100%;height:100%;object-fit:cover}
+.dl{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.sw{display:flex;gap:8px;margin:8px 0}.sw i{width:28px;height:28px;border-radius:50%;cursor:pointer;border:2px solid var(--line)}
+@media print{nav,details,.btns{display:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav data-html2canvas-ignore="true"><a href="#card" id="n-card">Business Card</a><a href="#portfolio" id="n-portfolio">Portfolio</a></nav>
+
+<section id="v-card" class="view">
+  <div class="hero">
+    <div class="av" id="av">RP</div>
+    <h1>R P</h1>
+    <p>Business Development · Channel &amp; Partner Marketing · Project Coordination</p>
+    <p>Colombo, Sri Lanka</p>
+  </div>
+  <div class="card">
+    <div class="row"><b>Mobile</b><a href="tel:01297566968">01297566968</a></div>
+    <div class="row"><b>Email</b><a href="mailto:r@gmail.com">r@gmail.com</a></div>
+    <div class="row"><b>LinkedIn</b><a href="https://linkedin.com/rp" target="_blank" rel="noopener">linkedin.com/rp</a></div>
+    <div class="row"><b>Location</b>Colombo, Sri Lanka</div>
+    <div class="btns" data-html2canvas-ignore="true">
+      <a class="btn" id="wa" href="#" target="_blank" rel="noopener">WhatsApp</a>
+      <a class="btn" href="#" id="vcf">Save contact</a>
+      <a class="btn" href="tel:01297566968">Call</a>
+      <a class="btn" href="mailto:r@gmail.com">Email</a>
+      <a class="btn alt" href="https://linkedin.com/rp" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn alt" href="#portfolio">View Portfolio</a>
+    </div>
+  </div>
+  <div class="card">
+    <h2>Scan to share</h2>
+    <div class="qrs">
+      <div class="qr"><div class="box" id="qr-card"></div><small>Opens this business card</small></div>
+      <div class="qr"><div class="box" id="qr-portfolio"></div><small>Opens my portfolio</small></div>
+    </div>
+    <div class="dl" data-html2canvas-ignore="true"><button class="jpg" data-v="v-card" data-n="RP-business-card">Download card (JPG)</button><button class="jpg" data-v="v-portfolio" data-n="RP-portfolio">Download portfolio (JPG)</button></div>
+    <details data-html2canvas-ignore="true">
+      <summary>Settings: public link &amp; colour</summary><div class="sw" id="sw"></div>
+      <input id="pub" placeholder="Paste your shared page link here" inputmode="url">
+      <button id="savePub">Update QR codes</button>
+    </details>
+  </div>
+</section>
+
+<section id="v-portfolio" class="view">
+  <div class="hero"><h1>R P</h1><p>Professional Portfolio</p></div>
+  <div class="card"><h2>Professional Summary</h2>
+    <p>Versatile business professional with experience spanning business development, regional marketing, channel development, project coordination, stakeholder management, human resources and business operations. Experienced in building relationships, coordinating cross-functional initiatives and supporting business growth across international markets. Combines an MBA and an IT degree with practical experience in technology-led organisations, partner ecosystems and remote collaboration.</p></div>
+  <div class="card"><h2>Core Competencies</h2><div class="tags" id="comp"></div></div>
+  <div class="card"><h2>Professional Experience</h2><div id="exp"></div></div>
+  <div class="card"><h2>Selected Highlights</h2><div id="hl"></div></div>
+  <div class="card"><h2>Education &amp; Qualifications</h2><ul>
+    <li>MBA – London Metropolitan University, UK</li>
+    <li>BSc in Computing and Information Systems – London Metropolitan University, UK</li>
+    <li>Professional Diploma in Digital Marketing – Asia Pacific Institute of Digital Marketing</li>
+    <li>National Diploma in Human Resource Management &amp; Development – NIBM</li></ul></div>
+  <div class="card"><h2>Digital Tools</h2><div class="tags" id="tools"></div></div>
+  <div class="card"><h2>Additional Strengths</h2><div class="tags" id="str"></div></div>
+  <div class="btns" data-html2canvas-ignore="true"><a class="btn" href="mailto:r@gmail.com">Get in touch</a><a class="btn alt" href="#card">Back to card</a></div>
+</section>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script>
+/* ===== EDIT YOUR DETAILS HERE ===== */
+var CONFIG={
+  name:"Radhika Perea",
+  photo:"RP.jpg",                      /* e.g. "photo.jpg" (upload the file next to index.html) */
+  phone:"+94771701818", /* WhatsApp number: country code, no + or spaces */
+  email:"augusti.perera@gmail.com", linkedin:"linkedin.com/in/radhika-perera", city:"Colombo, Sri Lanka",
+  title:"Channel & Partner Marketing · Business Development · Project Coordination",
+  accent:"#0f6b7a", hero:"#0f2a43",
+  publicUrl:""                   /* after hosting, paste your GitHub Pages link here */
+};
+var highlights=[
+ ["First overseas project – Maldives","Led channel development and market entry across Southeast Asia, securing the company’s first overseas business project and 15 active partners."],
+ ["Microsoft Wavenet Connect AI Innovation Day","Coordinated the inaugural event, aligning content, communications and stakeholder requirements across APAC and GCC partners."],
+ ["Regional partner marketing – 12 markets (HPE)","Managed B2B campaigns, events and demand generation linked to an annual pipeline above USD 5 million."]
+];
+/* ===== END OF EDIT AREA ===== */
+var comp="Business Development & Strategic Partnerships|Stakeholder & Relationship Management|Project & Programme Coordination|Business Operations & Administration|Channel & Partner Development|Marketing & Go-to-Market|Market Research & Analysis|Cross-functional Collaboration|Campaign & Event Management|Human Resources Support|Reporting & Performance Monitoring".split("|");
+var tools="Microsoft 365|Google Workspace|Salesforce|HubSpot|Google Analytics 4|Meta Business Suite|LinkedIn Campaign Manager|Confluence|SharePoint|Canva|Adobe Creative Suite|Email & WhatsApp Marketing|AI-assisted Research Tools".split("|");
+var str="International & remote collaboration|Clear written and verbal communication|Research and information synthesis|Independent prioritisation|Confidentiality|Adaptability".split("|");
+var exp=[
+["AI Research Consultant (Project-Based)","International AI Investment Fund Consortium","May 2025 – Present",["Research AI projects, technologies and market segments for overseas business leaders and investors, turning findings into decision-support insights.","Analyse AI value chains, trends and market potential to support strategic and investment assessments."]],
+["Cambridge Examination Invigilator","Horizon Campus","April 2026 – Present",["Support Cambridge examination administration, candidate coordination and examination-day operations."]],
+["Manager – Channel Marketing","Wavenet","July 2024 – December 2024",["Coordinated B2B go-to-market and partner marketing across APAC and GCC markets.","Developed and launched the Wavelync partner newsletter.","Coordinated the inaugural Microsoft Wavenet Connect AI Innovation Day.","Introduced three active partners and identified ten high-potential customers."]],
+["Channel Development & Marketing","Premium-Line SEA HUB Distribution / DCL Engineering","March 2022 – June 2024",["Led channel development and market entry across Southeast Asia, securing the company’s first overseas project in the Maldives.","Recruited, onboarded and enabled 15 active business partners.","Coordinated partner presentations, demonstrations and regional engagement; handled HR and administrative responsibilities."]],
+["Senior Project Manager","STS International","October 2020 – February 2022",["Coordinated project activities, stakeholder communications and cross-functional deliverables."]],
+["Marketing Lead – Asia Emerging Countries","Hewlett Packard Enterprise (HPE)","October 2014 – September 2020",["Coordinated regional partner marketing programmes across 12 markets.","Managed B2B campaigns, events and demand generation; contributed to an annual sales pipeline exceeding USD 5 million."]],
+["Manager – Marketing","SLT Human Capital Solutions","September 2013 – September 2014",["Managed marketing planning, communications and stakeholder coordination."]],
+["Assistant Manager – Marketing","The Kingsbury Hotel","September 2010 – August 2013",["Coordinated marketing communications supporting online room sales, brand visibility and engagement."]],
+["Assistant Manager – Operations & Business Development","Micronet Information Systems","November 2008 – March 2010",["Supported business development, operations and client relationships."]],
+["Earlier experience","Nations Trust Bank (HR Intern) · Holy Family Convent (Computer Studies Teacher)","2004 – 2008",["HR administration and HRIS support; taught Computer Studies to Grades 1–8 and coordinated an ICT Day."]]
+];
+function esc(s){return s.replace(/&/g,"&amp;").replace(/</g,"&lt;")}
+function tags(id,a){document.getElementById(id).innerHTML=a.map(function(x){return "<span>"+esc(x)+"</span>"}).join("")}
+tags("comp",comp);tags("tools",tools);tags("str",str);
+document.getElementById("exp").innerHTML=exp.map(function(j){return '<div class="job"><h3>'+esc(j[0])+'</h3><div class="m">'+esc(j[1])+' · '+esc(j[2])+'</div><ul>'+j[3].map(function(b){return "<li>"+esc(b)+"</li>"}).join("")+"</ul></div>"}).join("");
+
+function base(){var v=CONFIG.publicUrl||"";try{v=localStorage.getItem("pub")||""}catch(e){}return (v||location.href).split("#")[0]}
+function makeQR(id,url){var el=document.getElementById(id);el.innerHTML="";try{new QRCode(el,{text:url,width:150,height:150,colorDark:"#0f2a43",colorLight:"#ffffff",correctLevel:QRCode.CorrectLevel.M})}catch(e){el.textContent="QR unavailable"}}
+function renderQR(){var b=base();makeQR("qr-card",b+"#card");makeQR("qr-portfolio",b+"#portfolio")}
+function route(){var h=(location.hash||"#card").slice(1);if(h!=="portfolio")h="card";
+["card","portfolio"].forEach(function(n){document.getElementById("v-"+n).classList.toggle("on",n===h);document.getElementById("n-"+n).classList.toggle("on",n===h)});window.scrollTo(0,0)}
+document.getElementById("savePub").onclick=function(){var v=document.getElementById("pub").value.trim();try{localStorage.setItem("pub",v)}catch(e){}renderQR()};
+document.getElementById("hl").innerHTML=highlights.map(function(h){return '<div class="job"><h3>'+esc(h[0])+'</h3><p style="margin:4px 0 0">'+esc(h[1])+'</p></div>'}).join("");
+function setTheme(a,h){document.documentElement.style.setProperty("--accent",a);document.documentElement.style.setProperty("--hero",h)}
+setTheme(CONFIG.accent,CONFIG.hero);
+[["#0f6b7a","#0f2a43"],["#2f5fd0","#14213d"],["#b4532a","#2b1d16"],["#2e7d4f","#10261a"],["#7a3fa0","#25143a"]].forEach(function(c){var i=document.createElement("i");i.style.background=c[0];i.onclick=function(){setTheme(c[0],c[1])};document.getElementById("sw").appendChild(i)});
+var av=document.getElementById("av");if(CONFIG.photo){av.innerHTML='<img src="'+CONFIG.photo+'" alt="'+CONFIG.name+'">'}else{av.textContent=CONFIG.initials}
+document.getElementById("wa").href="https://wa.me/"+CONFIG.whatsapp;
+document.getElementById("vcf").onclick=function(e){e.preventDefault();var v="BEGIN:VCARD\r\nVERSION:3.0\r\nFN:"+CONFIG.name+"\r\nTEL;TYPE=CELL:"+CONFIG.phone+"\r\nEMAIL:"+CONFIG.email+"\r\nURL:"+CONFIG.linkedin+"\r\nADR:;;"+CONFIG.city+";;;;\r\nEND:VCARD";var a=document.createElement("a");a.href=URL.createObjectURL(new Blob([v],{type:"text/vcard"}));a.download="RP-contact.vcf";document.body.appendChild(a);a.click();a.remove()};
+Array.prototype.forEach.call(document.querySelectorAll(".jpg"),function(b){b.onclick=function(){
+ var id=b.getAttribute("data-v"),el=document.getElementById(id),was=location.hash;
+ var other=document.querySelector(".view.on");el.classList.add("on");
+ if(typeof html2canvas==="undefined"){alert("Image tool not loaded. Check your internet connection.");return}
+ var bg=getComputedStyle(document.body).backgroundColor;
+ html2canvas(el,{scale:2,backgroundColor:bg,useCORS:true}).then(function(c){
+  var a=document.createElement("a");a.href=c.toDataURL("image/jpeg",0.92);a.download=b.getAttribute("data-n")+".jpg";document.body.appendChild(a);a.click();a.remove();route()
+ }).catch(function(){route();alert("Could not create the image.")})}});
+window.addEventListener("hashchange",route);route();renderQR();
+</script>
+</body>
+</html>
